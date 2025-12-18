@@ -1,0 +1,29 @@
+# Framework web moderno para construir APIs REST con Python
+fastapi
+
+# Servidor ASGI de producción para ejecutar aplicaciones web
+uvicorn[standard]
+
+# Validación de datos y configuración usando type hints de Python
+pydantic
+
+# Procesamiento de datos multipart/form-data en peticiones HTTP
+python-multipart
+
+# Carga de variables de entorno desde archivos .env
+python-dotenv
+
+# Framework para construir aplicaciones con modelos de lenguaje (LLMs)
+langchain
+
+# Integración de LangChain con la API de Google Gemini
+langchain-google-genai
+
+# Componentes y utilidades de la comunidad para LangChain
+langchain-community
+
+# Lectura y procesamiento de archivos PDF
+pypdf
+
+# Base de datos vectorial para almacenar y buscar embeddings
+chromadb
